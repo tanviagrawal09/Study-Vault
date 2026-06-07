@@ -1,0 +1,16 @@
+STUDYVAULT REPORT
+User: tanvi
+
+---------------------------------
+ID: 1
+Subject: Java
+Title: Classes and objects
+Priority: Low
+Tags: Basic Building Block
+---------------------------------
+ID: 2
+Subject: AI
+Title: ybtiruliryiyertli
+Priority: High
+Tags: d,yuxkcy,vkih
+---------------------------------
